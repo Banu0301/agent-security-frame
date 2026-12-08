@@ -1,0 +1,44 @@
+:root{--bg:#faf3f2;--card:#fff;--ink:#1c0b0d;--mute:#6d5558;--line:#e8d2d4;--red:#b80f1d;--tint:#fbe6e8;--glow:rgba(184,15,29,.10);--ok:#1f7a4d;--warn:#a86a00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0405;--card:#1a0a0c;--ink:#f6eaea;--mute:#b79ca0;--line:#3b161a;--red:#ff4150;--tint:#2a0d11;--glow:rgba(225,29,46,.28);--ok:#4ade80;--warn:#fbbf24}}
+:root[data-theme="dark"]{--bg:#0d0405;--card:#1a0a0c;--ink:#f6eaea;--mute:#b79ca0;--line:#3b161a;--red:#ff4150;--tint:#2a0d11;--glow:rgba(225,29,46,.28);--ok:#4ade80;--warn:#fbbf24}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background-image:radial-gradient(900px 420px at 85% -80px,var(--glow),transparent 70%)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+h1{font:400 clamp(30px,6vw,52px)/1.1 Georgia,"Times New Roman",serif;margin:8px 0 6px;max-width:16em}
+h1 b{display:block;font:800 clamp(30px,6vw,52px)/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em}
+.sub{color:var(--mute);max-width:40em;margin:12px 0 26px}
+.frame{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:28px}
+.frame div{border-left:3px solid var(--red);padding:4px 0 4px 12px}
+.frame strong{display:block;font-family:Georgia,serif;font-size:18px;font-weight:400}
+.frame span{color:var(--mute);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 14px;border-radius:99px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.stats{color:var(--mute);font-size:14px;margin:8px 0 22px}
+h2{font:400 24px/1.2 Georgia,serif;margin:30px 0 4px}
+.pl{color:var(--mute);font-size:14px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card[data-d="need"]{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 0 28px var(--glow)}
+.card[data-d="skip"]{opacity:.55}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.top h3{margin:0;font:700 17px/1.25 system-ui,sans-serif}
+.tags{display:flex;gap:6px;flex-shrink:0;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--tint);color:var(--red);white-space:nowrap}
+.tag.new{background:var(--red);color:#fff}
+.card p{margin:0;font-size:14.5px}
+.card p em{font-style:normal;font-weight:700}
+.card .t{color:var(--mute)}
+.dec{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.dec button{flex:1;border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 0;border-radius:8px;font:inherit;font-size:14px;cursor:pointer}
+.dec button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.dec button[data-v="later"][aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:#111}
+.dec button[data-v="skip"][aria-pressed="true"]{background:var(--mute);border-color:var(--mute);color:var(--bg)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.out{margin-top:36px;border-top:1px solid var(--line);padding-top:6px}
+textarea{width:100%;min-height:200px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:13.5px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.cp{margin-top:10px;background:var(--red);color:#fff;border:0;padding:10px 18px;border-radius:8px;font:inherit;cursor:pointer}
+.msg{color:var(--mute);font-size:14px;margin-left:10px}
+.empty{color:var(--mute);padding:18px 0}
