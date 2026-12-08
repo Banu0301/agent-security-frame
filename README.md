@@ -11,8 +11,7 @@ Features
 - Trade-off Analysis highlighting benefits, complexity, and limitations.
 - Interactive Checklist to mark each layer as "Need", "Later", or "Skip".
 - Decision Export to copy your final security implementation plan.
-- Light & Dark Themes for a better developer experience.
-- Zero Dependencies built using pure HTML, CSS, and JavaScript.
+
 
 Security Coverage
 
