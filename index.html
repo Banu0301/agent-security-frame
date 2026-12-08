@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agent Security Frame</title>
+<meta name="claude:search" content="An interactive checklist that frames security for AI agents that take real actions such as refunds or emails. Each defence layer shows what it does, how to implement it and its trade-off, and you mark it Need, Later or Skip. Dark crimson look, like an agent security architecture diagram.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<h1>If your agent can act, security is the product.<b>Frame it, then decide what you need.</b></h1>
+<p class="sub">A principal engineer’s frame for agents that issue refunds or send emails. Each layer shows what it does, how teams implement it, and what it costs. Mark each one Need, Later or Skip, then copy your list.</p>
+
+<div class="frame">
+<div><strong>Assume the model can be tricked</strong><span>Prompts and guardrails reduce risk. Code decides what is allowed.</span></div>
+<div><strong>Bound the blast radius</strong><span>Ask what is the worst single action it can take, then cap it.</span></div>
+<div><strong>Least privilege, short life</strong><span>One tool, one scope, minutes of access.</span></div>
+<div><strong>Every decision is recorded</strong><span>Fail closed, log who, what and why.</span></div>
+</div>
+
+<div class="bar" id="filters">
+<button class="chip" data-f="all" aria-pressed="true">All layers</button>
+<button class="chip" data-f="p1" aria-pressed="false">Day 1 only</button>
+<button class="chip" data-f="new" aria-pressed="false">Missing from the original diagram</button>
+<button class="chip" data-f="open" aria-pressed="false">Undecided</button>
+</div>
+<div class="stats" id="stats"></div>
+<div id="list"></div>
+
+<div class="out">
+<h2>Your decision list</h2>
+<p class="pl">Updates as you choose. Copy it and share it with the team.</p>
+<textarea id="out" readonly aria-label="Decision list"></textarea>
+<div><button class="cp" id="cp">Copy list</button><span class="msg" id="msg"></span></div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
